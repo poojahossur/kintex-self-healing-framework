@@ -1,0 +1,6 @@
+{
+  "name": "KinTex — Break. Repair. Rise.",
+  "description": "Multi-application self-healing resilience framework with real-time incident detection, rule-based root-cause analysis, automated recovery, and centralized developer telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

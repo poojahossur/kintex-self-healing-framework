@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --kx-bg-base: #0b0d10;
+    --kx-bg-elevated: #12151b;
+    --kx-surface: #171b22;
+    --kx-surface-hover: #1d222b;
+    --kx-border: rgba(255, 255, 255, 0.08);
+    --kx-text-primary: #eef1f5;
+    --kx-text-secondary: #98a2b3;
+    --kx-amber: #d49a45;
+    --kx-sage: #84b396;
+    --kx-crimson: #c95d5d;
+  }
+
+  html,
+  body {
+    background-color: var(--kx-bg-base);
+    color: var(--kx-text-primary);
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.kx-glass {
+  background: rgba(23, 27, 34, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.kx-surface {
+  background: #14181f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272d38;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #363e4d;
+}

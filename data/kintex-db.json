@@ -1,0 +1,2476 @@
+{
+  "applications": [
+    {
+      "appId": "app_kintex_store",
+      "name": "KinTex Flagship Store",
+      "subtitle": "Architectural Desk & Audio Hardware",
+      "domain": "store-hardware.kintex.local",
+      "apiKey": "ktx_live_flagship_9a4e7c21b80f",
+      "connected": true,
+      "connectedAt": "2026-12-15T05:02:38.560Z",
+      "disconnectedAt": "2026-12-15T05:02:27.127Z",
+      "lastHeartbeatAt": "2026-12-15T05:02:38.560Z",
+      "sdkVersion": "1.0.0",
+      "policy": {
+        "maxRetries": 2,
+        "baseDelayMs": 250,
+        "requestTimeoutMs": 2500,
+        "autoRecovery": true,
+        "cacheFallback": true,
+        "cacheTtlMs": 120000,
+        "imageFallback": true,
+        "circuitBreakerThreshold": 3,
+        "circuitBreakerCooldownMs": 12000
+      },
+      "faultState": {
+        "activeFault": "none",
+        "persistent": false,
+        "triggeredAt": null
+      },
+      "createdAt": "2026-12-14T19:59:07.841Z"
+    },
+    {
+      "appId": "app_vespera_home",
+      "name": "Vespera Home & Living",
+      "subtitle": "Botanical Apothecary & Stoneware",
+      "domain": "vespera-home.kintex.local",
+      "apiKey": "ktx_live_vespera_3f8d12c6e54a",
+      "connected": true,
+      "connectedAt": "2026-12-15T04:22:31.507Z",
+      "disconnectedAt": "2026-12-15T04:22:21.934Z",
+      "lastHeartbeatAt": "2026-12-15T04:22:31.507Z",
+      "sdkVersion": "1.0.0",
+      "policy": {
+        "maxRetries": 2,
+        "baseDelayMs": 250,
+        "requestTimeoutMs": 2500,
+        "autoRecovery": true,
+        "cacheFallback": true,
+        "cacheTtlMs": 120000,
+        "imageFallback": true,
+        "circuitBreakerThreshold": 3,
+        "circuitBreakerCooldownMs": 12000
+      },
+      "faultState": {
+        "activeFault": "none",
+        "persistent": false,
+        "triggeredAt": null
+      },
+      "createdAt": "2026-12-14T19:59:07.841Z"
+    }
+  ],
+  "incidents": [
+    {
+      "incidentId": "inc_mxo8jhgj_rx18w",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 607,
+      "timestamp": "2026-12-15T05:02:42.050Z"
+    },
+    {
+      "incidentId": "inc_mxo8jf93_mtiq9",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 675,
+      "timestamp": "2026-12-15T05:02:39.258Z"
+    },
+    {
+      "incidentId": "inc_mxo8jbe8_95y8k",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "unresolved",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T05:02:33.584Z"
+    },
+    {
+      "incidentId": "inc_mxo788ka_c97cb",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 613,
+      "timestamp": "2026-12-15T04:25:57.695Z"
+    },
+    {
+      "incidentId": "inc_mxo77vpv_r0e3k",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "unresolved",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T04:25:40.435Z"
+    },
+    {
+      "incidentId": "inc_mxo77iv3_yqhhq",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "cart_failure",
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "method": "POST",
+      "statusCode": 500,
+      "probableCause": "Cart/checkout mutation failed (HTTP 500); verified Idempotency-Key allows safe bounded retry.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 798,
+      "timestamp": "2026-12-15T04:25:24.454Z"
+    },
+    {
+      "incidentId": "inc_mxo77b6e_20d5o",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "cart_failure",
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "method": "POST",
+      "statusCode": 500,
+      "probableCause": "Cart/checkout mutation failed (HTTP 500); verified Idempotency-Key allows safe bounded retry.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 124,
+      "timestamp": "2026-12-15T04:25:13.814Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo779my_2fuz1",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "http_500",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 500,
+      "probableCause": "Internal server error (HTTP 500) on /api/stores/app_kintex_store/products.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 118,
+      "timestamp": "2026-12-15T04:25:11.818Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo77826_qx0z3",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "cart_failure",
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "method": "POST",
+      "statusCode": 500,
+      "probableCause": "Cart/checkout mutation failed (HTTP 500); verified Idempotency-Key allows safe bounded retry.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 96,
+      "timestamp": "2026-12-15T04:25:09.774Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo74bod_aa3bf",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 641,
+      "timestamp": "2026-12-15T04:22:55.134Z"
+    },
+    {
+      "incidentId": "inc_mxo749q0_0htzr",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T04:22:51.960Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo73u13_wzz0r",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "http_500",
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "method": "GET",
+      "statusCode": 500,
+      "probableCause": "Internal server error (HTTP 500) on /api/stores/app_vespera_home/products.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 750,
+      "timestamp": "2026-12-15T04:22:32.288Z"
+    },
+    {
+      "incidentId": "inc_mxo73r9m_fgpa2",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "http_500",
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "method": "GET",
+      "statusCode": 500,
+      "probableCause": "Internal server error (HTTP 500) on /api/stores/app_vespera_home/products.",
+      "strategyUsed": "none",
+      "recoveryStatus": "unresolved",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 11,
+      "timestamp": "2026-12-15T04:22:28.042Z",
+      "notes": "KinTex disconnected — incident logged as unresolved without automatic recovery."
+    },
+    {
+      "incidentId": "inc_mxo73pd4_b5u6s",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "http_500",
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "method": "GET",
+      "statusCode": 500,
+      "probableCause": "Internal server error (HTTP 500) on /api/stores/app_vespera_home/products.",
+      "strategyUsed": "none",
+      "recoveryStatus": "unresolved",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 115,
+      "timestamp": "2026-12-15T04:22:25.576Z",
+      "notes": "KinTex disconnected — incident logged as unresolved without automatic recovery."
+    },
+    {
+      "incidentId": "inc_mxo70pne_4ns19",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T04:20:05.978Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo70ghi_7ifce",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 3114,
+      "timestamp": "2026-12-15T04:19:54.708Z"
+    },
+    {
+      "incidentId": "inc_mxo70bj5_vkh8g",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 609,
+      "timestamp": "2026-12-15T04:19:48.290Z"
+    },
+    {
+      "incidentId": "inc_mxo709gi_rac3y",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 583,
+      "timestamp": "2026-12-15T04:19:45.577Z"
+    },
+    {
+      "incidentId": "inc_mxo706s5_p17l8",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "cart_failure",
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "method": "POST",
+      "statusCode": 500,
+      "probableCause": "Cart/checkout mutation failed (HTTP 500); verified Idempotency-Key allows safe bounded retry.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 85,
+      "timestamp": "2026-12-15T04:19:41.527Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo700bh_eu7oz",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T04:19:33.149Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo69tsj_8zz7t",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 637,
+      "timestamp": "2026-12-15T03:59:12.272Z"
+    },
+    {
+      "incidentId": "inc_mxo69s20_izdwi",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-lmp-03",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-15T03:59:09.384Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo69oyi_9ia84",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 408,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 1454,
+      "timestamp": "2026-12-15T03:59:05.370Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo69mc5_eucun",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 2503,
+      "timestamp": "2026-12-15T03:59:01.973Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxo69gqz_ylbid",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 3179,
+      "timestamp": "2026-12-15T03:58:55.407Z"
+    },
+    {
+      "incidentId": "inc_mxo69cyn_u2usg",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 682,
+      "timestamp": "2026-12-15T03:58:50.505Z"
+    },
+    {
+      "incidentId": "inc_mxnt9xeo_58c22",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_vespera_home/media/vsp-twl-06",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 549,
+      "timestamp": "2026-12-14T21:55:21.862Z"
+    },
+    {
+      "incidentId": "inc_mxnt9u2s_6u1zh",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 3091,
+      "timestamp": "2026-12-14T21:55:17.578Z"
+    },
+    {
+      "incidentId": "inc_mxnt9nxf_4pjac",
+      "appId": "app_vespera_home",
+      "appName": "Vespera Home & Living",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "none",
+      "recoveryStatus": "unresolved",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 2503,
+      "timestamp": "2026-12-14T21:55:09.028Z",
+      "notes": "KinTex disconnected — incident logged as unresolved without automatic recovery."
+    },
+    {
+      "incidentId": "inc_mxnt41kc_ztyi6",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-pen-05",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 604,
+      "timestamp": "2026-12-14T21:50:47.368Z"
+    },
+    {
+      "incidentId": "inc_mxnt3yx3_rk336",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 504,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 3073,
+      "timestamp": "2026-12-14T21:50:43.901Z"
+    },
+    {
+      "incidentId": "inc_mxnt3v1q_jl2ih",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "timeout",
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "method": "GET",
+      "statusCode": 408,
+      "probableCause": "Upstream request exceeded 2500ms SLA threshold (latency spike or stalled worker).",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 2124,
+      "timestamp": "2026-12-14T21:50:38.945Z"
+    },
+    {
+      "incidentId": "inc_mxnt3r4s_gy7qg",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 541,
+      "timestamp": "2026-12-14T21:50:33.785Z"
+    },
+    {
+      "incidentId": "inc_mxnsrv3s_p87yj",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-spk-02",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 685,
+      "timestamp": "2026-12-14T21:41:19.205Z"
+    },
+    {
+      "incidentId": "inc_mxnsouv7_draoo",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 571,
+      "timestamp": "2026-12-14T21:38:58.814Z"
+    },
+    {
+      "incidentId": "inc_mxnsory8_4b22v",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Product media asset returned HTTP 404 while KinTex was disconnected.",
+      "strategyUsed": "none",
+      "recoveryStatus": "manually_restored",
+      "stageReached": "detected",
+      "attempts": 1,
+      "kintexConnected": false,
+      "durationMs": 0,
+      "timestamp": "2026-12-14T21:38:54.464Z",
+      "notes": "Operator manually restored normal service operation."
+    },
+    {
+      "incidentId": "inc_mxnsomxu_euc3e",
+      "appId": "app_kintex_store",
+      "appName": "KinTex Flagship Store",
+      "errorType": "missing_image",
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "method": "GET",
+      "statusCode": 404,
+      "probableCause": "Media CDN asset returned 404 Not Found.",
+      "strategyUsed": "bounded_retry_backoff",
+      "recoveryStatus": "kintex_recovered",
+      "stageReached": "verified",
+      "attempts": 2,
+      "kintexConnected": true,
+      "durationMs": 584,
+      "timestamp": "2026-12-14T21:38:48.554Z"
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act_mxo8jhx3_f00wm",
+      "incidentId": "inc_mxo8jhgj_rx18w",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T05:02:42.039Z"
+    },
+    {
+      "activityId": "act_mxo8jhmd_7hnhs",
+      "incidentId": "inc_mxo8jhgj_rx18w",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T05:02:41.653Z"
+    },
+    {
+      "activityId": "act_mxo8jhgk_0jc5w",
+      "incidentId": "inc_mxo8jhgj_rx18w",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T05:02:41.444Z"
+    },
+    {
+      "activityId": "act_mxo8jfra_w2zg1",
+      "incidentId": "inc_mxo8jf93_mtiq9",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T05:02:39.238Z"
+    },
+    {
+      "activityId": "act_mxo8jfff_grp24",
+      "incidentId": "inc_mxo8jf93_mtiq9",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T05:02:38.811Z"
+    },
+    {
+      "activityId": "act_mxo8jf93_o2fwa",
+      "incidentId": "inc_mxo8jf93_mtiq9",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T05:02:38.583Z"
+    },
+    {
+      "activityId": "act_mxo8jf8n_e549",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T05:02:38.560Z"
+    },
+    {
+      "activityId": "act_mxo8j6f2_squa",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T05:02:27.127Z"
+    },
+    {
+      "activityId": "act_mxo7890t_pyk63",
+      "incidentId": "inc_mxo788ka_c97cb",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T04:25:57.677Z"
+    },
+    {
+      "activityId": "act_mxo788pn_97qrf",
+      "incidentId": "inc_mxo788ka_c97cb",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T04:25:57.275Z"
+    },
+    {
+      "activityId": "act_mxo788ka_j1bs6",
+      "incidentId": "inc_mxo788ka_c97cb",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T04:25:57.082Z"
+    },
+    {
+      "activityId": "act_mxo788je_rzde",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T04:25:57.043Z"
+    },
+    {
+      "activityId": "act_mxo77u3u_k1o8",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T04:25:38.335Z"
+    },
+    {
+      "activityId": "act_mxo77rea_gu4x",
+      "incidentId": "manual_restore",
+      "appId": "app_kintex_store",
+      "stage": "manually_restored",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/stores/app_kintex_store/faults",
+      "message": "Manual restore executed on KinTex Flagship Store (11 unresolved incident(s) marked manually restored).",
+      "timestamp": "2026-12-15T04:25:34.806Z"
+    },
+    {
+      "activityId": "act_mxo77jb8_c8d4e",
+      "incidentId": "inc_mxo77iv3_yqhhq",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-15T04:25:24.356Z"
+    },
+    {
+      "activityId": "act_mxo77j11_jau8m",
+      "incidentId": "inc_mxo77iv3_yqhhq",
+      "appId": "app_kintex_store",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-15T04:25:23.989Z"
+    },
+    {
+      "activityId": "act_mxo77j07_9ucy4",
+      "incidentId": "inc_mxo77iv3_yqhhq",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-15T04:25:23.959Z"
+    },
+    {
+      "activityId": "act_mxo77iv3_fyxgq",
+      "incidentId": "inc_mxo77iv3_yqhhq",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/cart/items",
+      "message": "Failure detected (500): Cart reservation service failed (HTTP 500)",
+      "timestamp": "2026-12-15T04:25:23.775Z"
+    },
+    {
+      "activityId": "act_mxo77fdc_7hvg",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T04:25:19.242Z"
+    },
+    {
+      "activityId": "act_mxo774tq_xfod",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T04:25:05.565Z"
+    },
+    {
+      "activityId": "act_mxo74c5n_gpm6x",
+      "incidentId": "inc_mxo74bod_aa3bf",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T04:22:55.115Z"
+    },
+    {
+      "activityId": "act_mxo74bur_spu3s",
+      "incidentId": "inc_mxo74bod_aa3bf",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T04:22:54.723Z"
+    },
+    {
+      "activityId": "act_mxo74bod_pwblj",
+      "incidentId": "inc_mxo74bod_aa3bf",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T04:22:54.493Z"
+    },
+    {
+      "activityId": "act_mxo74bo0_s99i",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T04:22:54.471Z"
+    },
+    {
+      "activityId": "act_mxo73uh3_2k5xn",
+      "incidentId": "inc_mxo73u13_wzz0r",
+      "appId": "app_vespera_home",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-15T04:22:32.199Z"
+    },
+    {
+      "activityId": "act_mxo73u7a_ylprp",
+      "incidentId": "inc_mxo73u13_wzz0r",
+      "appId": "app_vespera_home",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-15T04:22:31.846Z"
+    },
+    {
+      "activityId": "act_mxo73u6b_s9eoc",
+      "incidentId": "inc_mxo73u13_wzz0r",
+      "appId": "app_vespera_home",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-15T04:22:31.811Z"
+    },
+    {
+      "activityId": "act_mxo73u14_u1atk",
+      "incidentId": "inc_mxo73u13_wzz0r",
+      "appId": "app_vespera_home",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Failure detected (500): Internal Server Error (HTTP 500)",
+      "timestamp": "2026-12-15T04:22:31.624Z"
+    },
+    {
+      "activityId": "act_mxo73ty3_gy4y",
+      "incidentId": "handshake",
+      "appId": "app_vespera_home",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "Vespera Home & Living connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T04:22:31.507Z"
+    },
+    {
+      "activityId": "act_mxo73mk7_k6t4",
+      "incidentId": "disconnect",
+      "appId": "app_vespera_home",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "Vespera Home & Living disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T04:22:21.934Z"
+    },
+    {
+      "activityId": "act_mxo70ong_nkhy",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T04:20:04.667Z"
+    },
+    {
+      "activityId": "act_mxo70gw6_ts9o0",
+      "incidentId": "inc_mxo70ghi_7ifce",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-15T04:19:54.630Z"
+    },
+    {
+      "activityId": "act_mxo70gmx_6zmq4",
+      "incidentId": "inc_mxo70ghi_7ifce",
+      "appId": "app_kintex_store",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-15T04:19:54.297Z"
+    },
+    {
+      "activityId": "act_mxo70gml_fbskd",
+      "incidentId": "inc_mxo70ghi_7ifce",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-15T04:19:54.285Z"
+    },
+    {
+      "activityId": "act_mxo70ghi_2rm76",
+      "incidentId": "inc_mxo70ghi_7ifce",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Failure detected (504): Request timed out after 2500ms",
+      "timestamp": "2026-12-15T04:19:54.102Z"
+    },
+    {
+      "activityId": "act_mxo70bze_l8rj6",
+      "incidentId": "inc_mxo70bj5_vkh8g",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T04:19:48.266Z"
+    },
+    {
+      "activityId": "act_mxo70bp0_9l2mk",
+      "incidentId": "inc_mxo70bj5_vkh8g",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T04:19:47.892Z"
+    },
+    {
+      "activityId": "act_mxo70bj5_2linz",
+      "incidentId": "inc_mxo70bj5_vkh8g",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T04:19:47.681Z"
+    },
+    {
+      "activityId": "act_mxo709w7_rfnsp",
+      "incidentId": "inc_mxo709gi_rac3y",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T04:19:45.559Z"
+    },
+    {
+      "activityId": "act_mxo709n3_yomzf",
+      "incidentId": "inc_mxo709gi_rac3y",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T04:19:45.231Z"
+    },
+    {
+      "activityId": "act_mxo709gi_izw5d",
+      "incidentId": "inc_mxo709gi_rac3y",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T04:19:44.994Z"
+    },
+    {
+      "activityId": "act_mxo709fz_00yd",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T04:19:44.966Z"
+    },
+    {
+      "activityId": "act_mxo6zuew_9dkn",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T04:19:25.487Z"
+    },
+    {
+      "activityId": "act_mxo69u9y_2w2kh",
+      "incidentId": "inc_mxo69tsj_8zz7t",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T03:59:12.262Z"
+    },
+    {
+      "activityId": "act_mxo69tzb_rll5u",
+      "incidentId": "inc_mxo69tsj_8zz7t",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T03:59:11.879Z"
+    },
+    {
+      "activityId": "act_mxo69tsj_r96f8",
+      "incidentId": "inc_mxo69tsj_8zz7t",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T03:59:11.635Z"
+    },
+    {
+      "activityId": "act_mxo69ts6_otpx",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-15T03:59:11.615Z"
+    },
+    {
+      "activityId": "act_mxo69j44_ukag",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-15T03:58:57.785Z"
+    },
+    {
+      "activityId": "act_mxo69h6g_hwd0n",
+      "incidentId": "inc_mxo69gqz_ylbid",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-15T03:58:55.288Z"
+    },
+    {
+      "activityId": "act_mxo69gwe_i9mpl",
+      "incidentId": "inc_mxo69gqz_ylbid",
+      "appId": "app_kintex_store",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-15T03:58:54.926Z"
+    },
+    {
+      "activityId": "act_mxo69gw2_2wkhf",
+      "incidentId": "inc_mxo69gqz_ylbid",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-15T03:58:54.914Z"
+    },
+    {
+      "activityId": "act_mxo69gqz_gq9bp",
+      "incidentId": "inc_mxo69gqz_ylbid",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Failure detected (504): Request timed out after 2500ms",
+      "timestamp": "2026-12-15T03:58:54.731Z"
+    },
+    {
+      "activityId": "act_mxo69dgx_8txzs",
+      "incidentId": "inc_mxo69cyn_u2usg",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-15T03:58:50.481Z"
+    },
+    {
+      "activityId": "act_mxo69d3s_sa09y",
+      "incidentId": "inc_mxo69cyn_u2usg",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-15T03:58:50.008Z"
+    },
+    {
+      "activityId": "act_mxo69cyo_8e3vj",
+      "incidentId": "inc_mxo69cyn_u2usg",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-15T03:58:49.824Z"
+    },
+    {
+      "activityId": "act_mxnt9xtb_ejn67",
+      "incidentId": "inc_mxnt9xeo_58c22",
+      "appId": "app_vespera_home",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_vespera_home/media/vsp-twl-06",
+      "message": "Original product image restored and verified for Belgian Flax Waffle Bath Sheet.",
+      "timestamp": "2026-12-14T21:55:21.839Z"
+    },
+    {
+      "activityId": "act_mxnt9xjc_x8507",
+      "incidentId": "inc_mxnt9xeo_58c22",
+      "appId": "app_vespera_home",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/media/vsp-twl-06",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:55:21.480Z"
+    },
+    {
+      "activityId": "act_mxnt9xeo_z96bh",
+      "incidentId": "inc_mxnt9xeo_58c22",
+      "appId": "app_vespera_home",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/media/vsp-twl-06",
+      "message": "Missing image detected (HTTP 404) for Belgian Flax Waffle Bath Sheet",
+      "timestamp": "2026-12-14T21:55:21.312Z"
+    },
+    {
+      "activityId": "act_mxnt9uhn_51kl7",
+      "incidentId": "inc_mxnt9u2s_6u1zh",
+      "appId": "app_vespera_home",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-14T21:55:17.532Z"
+    },
+    {
+      "activityId": "act_mxnt9u8l_xeexs",
+      "incidentId": "inc_mxnt9u2s_6u1zh",
+      "appId": "app_vespera_home",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-14T21:55:17.205Z"
+    },
+    {
+      "activityId": "act_mxnt9u81_h7xfs",
+      "incidentId": "inc_mxnt9u2s_6u1zh",
+      "appId": "app_vespera_home",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-14T21:55:17.185Z"
+    },
+    {
+      "activityId": "act_mxnt9u2s_yo5ex",
+      "incidentId": "inc_mxnt9u2s_6u1zh",
+      "appId": "app_vespera_home",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_vespera_home/products",
+      "message": "Failure detected (504): Request timed out after 2500ms",
+      "timestamp": "2026-12-14T21:55:16.996Z"
+    },
+    {
+      "activityId": "act_mxnt9s4d_vcw2",
+      "incidentId": "handshake",
+      "appId": "app_vespera_home",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "Vespera Home & Living connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-14T21:55:14.455Z"
+    },
+    {
+      "activityId": "act_mxnt420p_wwcou",
+      "incidentId": "inc_mxnt41kc_ztyi6",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-pen-05",
+      "message": "Original product image restored and verified for Grade-5 Titanium Bolt Instrument.",
+      "timestamp": "2026-12-14T21:50:47.353Z"
+    },
+    {
+      "activityId": "act_mxnt41r4_052ii",
+      "incidentId": "inc_mxnt41kc_ztyi6",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-pen-05",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:50:47.008Z"
+    },
+    {
+      "activityId": "act_mxnt41kd_xsvbk",
+      "incidentId": "inc_mxnt41kc_ztyi6",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-pen-05",
+      "message": "Missing image detected (HTTP 404) for Grade-5 Titanium Bolt Instrument",
+      "timestamp": "2026-12-14T21:50:46.765Z"
+    },
+    {
+      "activityId": "act_mxnt3zb6_cvmkm",
+      "incidentId": "inc_mxnt3yx3_rk336",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-14T21:50:43.842Z"
+    },
+    {
+      "activityId": "act_mxnt3z2l_tztow",
+      "incidentId": "inc_mxnt3yx3_rk336",
+      "appId": "app_kintex_store",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-14T21:50:43.533Z"
+    },
+    {
+      "activityId": "act_mxnt3z24_i0ejs",
+      "incidentId": "inc_mxnt3yx3_rk336",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-14T21:50:43.516Z"
+    },
+    {
+      "activityId": "act_mxnt3yx3_noo1d",
+      "incidentId": "inc_mxnt3yx3_rk336",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Failure detected (504): Request timed out after 2500ms",
+      "timestamp": "2026-12-14T21:50:43.335Z"
+    },
+    {
+      "activityId": "act_mxnt3vgu_xvqhu",
+      "incidentId": "inc_mxnt3v1q_jl2ih",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Verified HTTP 200 response restored normal service",
+      "timestamp": "2026-12-14T21:50:38.862Z"
+    },
+    {
+      "activityId": "act_mxnt3v7b_hmi1m",
+      "incidentId": "inc_mxnt3v1q_jl2ih",
+      "appId": "app_kintex_store",
+      "stage": "recovering",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Retry attempt 1/2 dispatched (250ms backoff)",
+      "timestamp": "2026-12-14T21:50:38.519Z"
+    },
+    {
+      "activityId": "act_mxnt3v6w_b8dm5",
+      "incidentId": "inc_mxnt3v1q_jl2ih",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Root-cause analysis complete. Selected strategy: bounded_retry_backoff",
+      "timestamp": "2026-12-14T21:50:38.504Z"
+    },
+    {
+      "activityId": "act_mxnt3v1r_4uhux",
+      "incidentId": "inc_mxnt3v1q_jl2ih",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/products",
+      "message": "Failure detected (408): Temporary network timeout (HTTP 408): upstream connection reset",
+      "timestamp": "2026-12-14T21:50:38.319Z"
+    },
+    {
+      "activityId": "act_mxnt3rjc_l257d",
+      "incidentId": "inc_mxnt3r4s_gy7qg",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-14T21:50:33.768Z"
+    },
+    {
+      "activityId": "act_mxnt3r9i_4bkd7",
+      "incidentId": "inc_mxnt3r4s_gy7qg",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:50:33.414Z"
+    },
+    {
+      "activityId": "act_mxnt3r4t_1hsz5",
+      "incidentId": "inc_mxnt3r4s_gy7qg",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-14T21:50:33.245Z"
+    },
+    {
+      "activityId": "act_mxnsrvm8_2p9m8",
+      "incidentId": "inc_mxnsrv3s_p87yj",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-spk-02",
+      "message": "Original product image restored and verified for REF-1 Studio Reference Monitor.",
+      "timestamp": "2026-12-14T21:41:19.184Z"
+    },
+    {
+      "activityId": "act_mxnsrvac_th5fu",
+      "incidentId": "inc_mxnsrv3s_p87yj",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-spk-02",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:41:18.756Z"
+    },
+    {
+      "activityId": "act_mxnsrv3t_v4o1q",
+      "incidentId": "inc_mxnsrv3s_p87yj",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-spk-02",
+      "message": "Missing image detected (HTTP 404) for REF-1 Studio Reference Monitor",
+      "timestamp": "2026-12-14T21:41:18.521Z"
+    },
+    {
+      "activityId": "act_mxnsovam_ha8jm",
+      "incidentId": "inc_mxnsouv7_draoo",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-14T21:38:58.798Z"
+    },
+    {
+      "activityId": "act_mxnsov0p_0okji",
+      "incidentId": "inc_mxnsouv7_draoo",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:38:58.441Z"
+    },
+    {
+      "activityId": "act_mxnsouv7_usxrh",
+      "incidentId": "inc_mxnsouv7_draoo",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-14T21:38:58.243Z"
+    },
+    {
+      "activityId": "act_mxnsouuv_t4n9",
+      "incidentId": "handshake",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/kintex/sdk/handshake",
+      "message": "KinTex Flagship Store connected via @kintex/self-healing-agent SDK v1.0.0",
+      "timestamp": "2026-12-14T21:38:58.227Z"
+    },
+    {
+      "activityId": "act_mxnsoqj3_ey04",
+      "incidentId": "disconnect",
+      "appId": "app_kintex_store",
+      "stage": "idle",
+      "strategy": "none",
+      "attempt": 0,
+      "endpoint": "/api/kintex/sdk/disconnect",
+      "message": "KinTex Flagship Store disconnected from KinTex self-healing agent",
+      "timestamp": "2026-12-14T21:38:52.619Z"
+    },
+    {
+      "activityId": "act_mxnsondn_xpdla",
+      "incidentId": "inc_mxnsomxu_euc3e",
+      "appId": "app_kintex_store",
+      "stage": "verified",
+      "strategy": "bounded_retry_backoff",
+      "attempt": 2,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Original product image restored and verified for Monolith 75 Mechanical Keyboard.",
+      "timestamp": "2026-12-14T21:38:48.539Z"
+    },
+    {
+      "activityId": "act_mxnson45_ag2tt",
+      "incidentId": "inc_mxnsomxu_euc3e",
+      "appId": "app_kintex_store",
+      "stage": "analysing",
+      "strategy": "image_fallback",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Analysed missing media 404 — preparing bounded media retry & fallback verification",
+      "timestamp": "2026-12-14T21:38:48.197Z"
+    },
+    {
+      "activityId": "act_mxnsomy0_fhas1",
+      "incidentId": "inc_mxnsomxu_euc3e",
+      "appId": "app_kintex_store",
+      "stage": "detected",
+      "strategy": "none",
+      "attempt": 1,
+      "endpoint": "/api/stores/app_kintex_store/media/ktx-kbd-01",
+      "message": "Missing image detected (HTTP 404) for Monolith 75 Mechanical Keyboard",
+      "timestamp": "2026-12-14T21:38:47.976Z"
+    }
+  ],
+  "cartItems": [
+    {
+      "id": "ci_mxo77jal_y7rt",
+      "appId": "app_kintex_store",
+      "productId": "ktx-kbd-01",
+      "title": "Monolith 75 Mechanical Keyboard",
+      "variant": "Anodized Slate / Brass",
+      "price": 340,
+      "quantity": 1,
+      "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ord_mxo6zd3d",
+      "orderNumber": "KT-960547",
+      "appId": "app_kintex_store",
+      "customerName": "H Pooja",
+      "customerEmail": "poojahossurr@gmail.com",
+      "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+      "items": [
+        {
+          "id": "ci_mxo694t5_tkel",
+          "appId": "app_kintex_store",
+          "productId": "ktx-lmp-03",
+          "title": "Cantilever Bronze Desk Lamp",
+          "variant": "Spun Bronze / Matte Steel",
+          "price": 295,
+          "quantity": 2,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+        },
+        {
+          "id": "ci_mxo697oa_nk5o",
+          "appId": "app_kintex_store",
+          "productId": "ktx-kbd-01",
+          "title": "Monolith 75 Mechanical Keyboard",
+          "variant": "Anodized Slate / Brass",
+          "price": 340,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+        },
+        {
+          "id": "ci_mxo6z4rk_3lon",
+          "appId": "app_kintex_store",
+          "productId": "ktx-spk-02",
+          "title": "REF-1 Studio Reference Monitor",
+          "variant": "Brushed Brass / Matte Black",
+          "price": 580,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+        }
+      ],
+      "subtotal": 1510,
+      "shipping": 0,
+      "total": 1510,
+      "createdAt": "2026-12-15T04:19:03.049Z"
+    },
+    {
+      "orderId": "ord_mxo691vl",
+      "orderNumber": "KT-862085",
+      "appId": "app_kintex_store",
+      "customerName": "H Pooja",
+      "customerEmail": "poojahossurr@gmail.com",
+      "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+      "items": [
+        {
+          "id": "ci_mxo68w3a_d05r",
+          "appId": "app_kintex_store",
+          "productId": "ktx-spk-02",
+          "title": "REF-1 Studio Reference Monitor",
+          "variant": "Brushed Brass / Matte Black",
+          "price": 580,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+        }
+      ],
+      "subtotal": 580,
+      "shipping": 0,
+      "total": 580,
+      "createdAt": "2026-12-15T03:58:35.457Z"
+    },
+    {
+      "orderId": "ord_mxnstjk7",
+      "orderNumber": "KT-792430",
+      "appId": "app_kintex_store",
+      "customerName": "VISHALINI M",
+      "customerEmail": "vishalini@gmail.com",
+      "shippingAddress": "ghjjjj",
+      "items": [
+        {
+          "id": "ci_mxnss2hq_gx3m",
+          "appId": "app_kintex_store",
+          "productId": "ktx-spk-02",
+          "title": "REF-1 Studio Reference Monitor",
+          "variant": "Brushed Brass / Matte Black",
+          "price": 580,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+        }
+      ],
+      "subtotal": 580,
+      "shipping": 0,
+      "total": 580,
+      "createdAt": "2026-12-14T21:42:36.872Z"
+    },
+    {
+      "orderId": "ord_mxnr6c4d",
+      "orderNumber": "KT-285912",
+      "appId": "app_kintex_store",
+      "customerName": "Alex Mercer",
+      "customerEmail": "alex@example.com",
+      "shippingAddress": "410 Studio Way",
+      "items": [
+        {
+          "id": "ci_mxnr6c3e_ltjq",
+          "appId": "app_kintex_store",
+          "productId": "ktx-kbd-01",
+          "title": "Monolith 75 Mechanical Keyboard",
+          "variant": "Anodized Slate / Brass",
+          "price": 340,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+        },
+        {
+          "id": "ci_mxnr6c3j_ifa3",
+          "appId": "app_kintex_store",
+          "productId": "ktx-lmp-03",
+          "title": "Cantilever Bronze Desk Lamp",
+          "variant": "Spun Bronze / Matte Steel",
+          "price": 295,
+          "quantity": 2,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+        }
+      ],
+      "subtotal": 930,
+      "shipping": 0,
+      "total": 930,
+      "createdAt": "2026-12-14T20:56:34.525Z"
+    },
+    {
+      "orderId": "ord_mxnqxynv",
+      "orderNumber": "KT-831015",
+      "appId": "app_kintex_store",
+      "customerName": "Alex Mercer",
+      "customerEmail": "alex@example.com",
+      "shippingAddress": "410 Studio Way",
+      "items": [
+        {
+          "id": "ci_mxnqxynd_gfo0",
+          "appId": "app_kintex_store",
+          "productId": "ktx-kbd-01",
+          "title": "Monolith 75 Mechanical Keyboard",
+          "variant": "Anodized Slate / Brass",
+          "price": 340,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+        },
+        {
+          "id": "ci_mxnqxynj_fohi",
+          "appId": "app_kintex_store",
+          "productId": "ktx-lmp-03",
+          "title": "Cantilever Bronze Desk Lamp",
+          "variant": "Spun Bronze / Matte Steel",
+          "price": 295,
+          "quantity": 2,
+          "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+        }
+      ],
+      "subtotal": 930,
+      "shipping": 0,
+      "total": 930,
+      "createdAt": "2026-12-14T20:50:03.835Z"
+    },
+    {
+      "orderId": "ord_mxnpw2js",
+      "orderNumber": "KT-501652",
+      "appId": "app_vespera_home",
+      "customerName": "H Pooja",
+      "customerEmail": "poojahossurr@gmail.com",
+      "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+      "items": [
+        {
+          "id": "ci_mxnpvyo4_6ooa",
+          "appId": "app_vespera_home",
+          "productId": "vsp-car-02",
+          "title": "Sage Glaze Pour-Over Carafe Set",
+          "variant": "Celadon Sage Set",
+          "price": 138,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+        }
+      ],
+      "subtotal": 138,
+      "shipping": 18,
+      "total": 156,
+      "createdAt": "2026-12-14T20:20:35.944Z"
+    },
+    {
+      "orderId": "ord_mxnpvogv",
+      "orderNumber": "KT-699165",
+      "appId": "app_vespera_home",
+      "customerName": "H Pooja",
+      "customerEmail": "poojahossurr@gmail.com",
+      "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+      "items": [
+        {
+          "id": "ci_mxnpvljp_he6p",
+          "appId": "app_vespera_home",
+          "productId": "vsp-car-02",
+          "title": "Sage Glaze Pour-Over Carafe Set",
+          "variant": "Celadon Sage Set",
+          "price": 138,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+        }
+      ],
+      "subtotal": 138,
+      "shipping": 18,
+      "total": 156,
+      "createdAt": "2026-12-14T20:20:17.695Z"
+    },
+    {
+      "orderId": "ord_mxnpvee2",
+      "orderNumber": "KT-423426",
+      "appId": "app_vespera_home",
+      "customerName": "H Pooja",
+      "customerEmail": "poojahossurr@gmail.com",
+      "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+      "items": [
+        {
+          "id": "ci_mxnpvben_ddf4",
+          "appId": "app_vespera_home",
+          "productId": "vsp-car-02",
+          "title": "Sage Glaze Pour-Over Carafe Set",
+          "variant": "Celadon Sage Set",
+          "price": 138,
+          "quantity": 1,
+          "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+        }
+      ],
+      "subtotal": 138,
+      "shipping": 18,
+      "total": 156,
+      "createdAt": "2026-12-14T20:20:04.634Z"
+    }
+  ],
+  "idempotencyCache": {
+    "app_vespera_home:cart:cart_app_vespera_home_vsp-car-02_1797279600596": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxnpvben_ddf4",
+            "appId": "app_vespera_home",
+            "productId": "vsp-car-02",
+            "title": "Sage Glaze Pour-Over Carafe Set",
+            "variant": "Celadon Sage Set",
+            "price": 138,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+          }
+        ],
+        "subtotal": 138
+      },
+      "createdAt": 1797279600767
+    },
+    "app_vespera_home:checkout:checkout_app_vespera_home_1797279604482": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnpvee2",
+          "orderNumber": "KT-423426",
+          "appId": "app_vespera_home",
+          "customerName": "H Pooja",
+          "customerEmail": "poojahossurr@gmail.com",
+          "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+          "items": [
+            {
+              "id": "ci_mxnpvben_ddf4",
+              "appId": "app_vespera_home",
+              "productId": "vsp-car-02",
+              "title": "Sage Glaze Pour-Over Carafe Set",
+              "variant": "Celadon Sage Set",
+              "price": 138,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+            }
+          ],
+          "subtotal": 138,
+          "shipping": 18,
+          "total": 156,
+          "createdAt": "2026-12-14T20:20:04.634Z"
+        }
+      },
+      "createdAt": 1797279604635
+    },
+    "app_vespera_home:cart:cart_app_vespera_home_vsp-car-02_1797279613760": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxnpvljp_he6p",
+            "appId": "app_vespera_home",
+            "productId": "vsp-car-02",
+            "title": "Sage Glaze Pour-Over Carafe Set",
+            "variant": "Celadon Sage Set",
+            "price": 138,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+          }
+        ],
+        "subtotal": 138
+      },
+      "createdAt": 1797279613909
+    },
+    "app_vespera_home:checkout:checkout_app_vespera_home_1797279617548": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnpvogv",
+          "orderNumber": "KT-699165",
+          "appId": "app_vespera_home",
+          "customerName": "H Pooja",
+          "customerEmail": "poojahossurr@gmail.com",
+          "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+          "items": [
+            {
+              "id": "ci_mxnpvljp_he6p",
+              "appId": "app_vespera_home",
+              "productId": "vsp-car-02",
+              "title": "Sage Glaze Pour-Over Carafe Set",
+              "variant": "Celadon Sage Set",
+              "price": 138,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+            }
+          ],
+          "subtotal": 138,
+          "shipping": 18,
+          "total": 156,
+          "createdAt": "2026-12-14T20:20:17.695Z"
+        }
+      },
+      "createdAt": 1797279617696
+    },
+    "app_vespera_home:cart:cart_app_vespera_home_vsp-car-02_1797279630773": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxnpvyo4_6ooa",
+            "appId": "app_vespera_home",
+            "productId": "vsp-car-02",
+            "title": "Sage Glaze Pour-Over Carafe Set",
+            "variant": "Celadon Sage Set",
+            "price": 138,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+          }
+        ],
+        "subtotal": 138
+      },
+      "createdAt": 1797279630916
+    },
+    "app_vespera_home:checkout:checkout_app_vespera_home_1797279635799": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnpw2js",
+          "orderNumber": "KT-501652",
+          "appId": "app_vespera_home",
+          "customerName": "H Pooja",
+          "customerEmail": "poojahossurr@gmail.com",
+          "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+          "items": [
+            {
+              "id": "ci_mxnpvyo4_6ooa",
+              "appId": "app_vespera_home",
+              "productId": "vsp-car-02",
+              "title": "Sage Glaze Pour-Over Carafe Set",
+              "variant": "Celadon Sage Set",
+              "price": 138,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_vespera_home/media/vsp-car-02"
+            }
+          ],
+          "subtotal": 138,
+          "shipping": 18,
+          "total": 156,
+          "createdAt": "2026-12-14T20:20:35.944Z"
+        }
+      },
+      "createdAt": 1797279635945
+    },
+    "app_kintex_store:checkout:e2e_checkout_1797281403833": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnqxynv",
+          "orderNumber": "KT-831015",
+          "appId": "app_kintex_store",
+          "customerName": "Alex Mercer",
+          "customerEmail": "alex@example.com",
+          "shippingAddress": "410 Studio Way",
+          "items": [
+            {
+              "id": "ci_mxnqxynd_gfo0",
+              "appId": "app_kintex_store",
+              "productId": "ktx-kbd-01",
+              "title": "Monolith 75 Mechanical Keyboard",
+              "variant": "Anodized Slate / Brass",
+              "price": 340,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+            },
+            {
+              "id": "ci_mxnqxynj_fohi",
+              "appId": "app_kintex_store",
+              "productId": "ktx-lmp-03",
+              "title": "Cantilever Bronze Desk Lamp",
+              "variant": "Spun Bronze / Matte Steel",
+              "price": 295,
+              "quantity": 2,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+            }
+          ],
+          "subtotal": 930,
+          "shipping": 0,
+          "total": 930,
+          "createdAt": "2026-12-14T20:50:03.835Z"
+        },
+        "items": [
+          {
+            "id": "ci_mxnqxynd_gfo0",
+            "appId": "app_kintex_store",
+            "productId": "ktx-kbd-01",
+            "title": "Monolith 75 Mechanical Keyboard",
+            "variant": "Anodized Slate / Brass",
+            "price": 340,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+          },
+          {
+            "id": "ci_mxnqxynj_fohi",
+            "appId": "app_kintex_store",
+            "productId": "ktx-lmp-03",
+            "title": "Cantilever Bronze Desk Lamp",
+            "variant": "Spun Bronze / Matte Steel",
+            "price": 295,
+            "quantity": 2,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+          }
+        ],
+        "subtotal": 930
+      },
+      "createdAt": 1797281403835
+    },
+    "app_kintex_store:checkout:e2e_checkout_flow_1797281794523": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnr6c4d",
+          "orderNumber": "KT-285912",
+          "appId": "app_kintex_store",
+          "customerName": "Alex Mercer",
+          "customerEmail": "alex@example.com",
+          "shippingAddress": "410 Studio Way",
+          "items": [
+            {
+              "id": "ci_mxnr6c3e_ltjq",
+              "appId": "app_kintex_store",
+              "productId": "ktx-kbd-01",
+              "title": "Monolith 75 Mechanical Keyboard",
+              "variant": "Anodized Slate / Brass",
+              "price": 340,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+            },
+            {
+              "id": "ci_mxnr6c3j_ifa3",
+              "appId": "app_kintex_store",
+              "productId": "ktx-lmp-03",
+              "title": "Cantilever Bronze Desk Lamp",
+              "variant": "Spun Bronze / Matte Steel",
+              "price": 295,
+              "quantity": 2,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+            }
+          ],
+          "subtotal": 930,
+          "shipping": 0,
+          "total": 930,
+          "createdAt": "2026-12-14T20:56:34.525Z"
+        }
+      },
+      "createdAt": 1797281794526
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-spk-02_1797284488087": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxnss2hq_gx3m",
+            "appId": "app_kintex_store",
+            "productId": "ktx-spk-02",
+            "title": "REF-1 Studio Reference Monitor",
+            "variant": "Brushed Brass / Matte Black",
+            "price": 580,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+          }
+        ],
+        "subtotal": 580
+      },
+      "createdAt": 1797284488107
+    },
+    "app_kintex_store:checkout:checkout_app_kintex_store_1797284556862": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxnstjk7",
+          "orderNumber": "KT-792430",
+          "appId": "app_kintex_store",
+          "customerName": "VISHALINI M",
+          "customerEmail": "vishalini@gmail.com",
+          "shippingAddress": "ghjjjj",
+          "items": [
+            {
+              "id": "ci_mxnss2hq_gx3m",
+              "appId": "app_kintex_store",
+              "productId": "ktx-spk-02",
+              "title": "REF-1 Studio Reference Monitor",
+              "variant": "Brushed Brass / Matte Black",
+              "price": 580,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+            }
+          ],
+          "subtotal": 580,
+          "shipping": 0,
+          "total": 580,
+          "createdAt": "2026-12-14T21:42:36.872Z"
+        }
+      },
+      "createdAt": 1797284556892
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-spk-02_1797307107905": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo68w3a_d05r",
+            "appId": "app_kintex_store",
+            "productId": "ktx-spk-02",
+            "title": "REF-1 Studio Reference Monitor",
+            "variant": "Brushed Brass / Matte Black",
+            "price": 580,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+          }
+        ],
+        "subtotal": 580
+      },
+      "createdAt": 1797307107966
+    },
+    "app_kintex_store:checkout:checkout_app_kintex_store_1797307115452": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxo691vl",
+          "orderNumber": "KT-862085",
+          "appId": "app_kintex_store",
+          "customerName": "H Pooja",
+          "customerEmail": "poojahossurr@gmail.com",
+          "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+          "items": [
+            {
+              "id": "ci_mxo68w3a_d05r",
+              "appId": "app_kintex_store",
+              "productId": "ktx-spk-02",
+              "title": "REF-1 Studio Reference Monitor",
+              "variant": "Brushed Brass / Matte Black",
+              "price": 580,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+            }
+          ],
+          "subtotal": 580,
+          "shipping": 0,
+          "total": 580,
+          "createdAt": "2026-12-15T03:58:35.457Z"
+        }
+      },
+      "createdAt": 1797307115472
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-lmp-03_1797307119256": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo694t5_tkel",
+            "appId": "app_kintex_store",
+            "productId": "ktx-lmp-03",
+            "title": "Cantilever Bronze Desk Lamp",
+            "variant": "Spun Bronze / Matte Steel",
+            "price": 295,
+            "quantity": 2,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+          }
+        ],
+        "subtotal": 295
+      },
+      "createdAt": 1797307119263
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-kbd-01_1797307122968": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo694t5_tkel",
+            "appId": "app_kintex_store",
+            "productId": "ktx-lmp-03",
+            "title": "Cantilever Bronze Desk Lamp",
+            "variant": "Spun Bronze / Matte Steel",
+            "price": 295,
+            "quantity": 2,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+          },
+          {
+            "id": "ci_mxo697oa_nk5o",
+            "appId": "app_kintex_store",
+            "productId": "ktx-kbd-01",
+            "title": "Monolith 75 Mechanical Keyboard",
+            "variant": "Anodized Slate / Brass",
+            "price": 340,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+          }
+        ],
+        "subtotal": 635
+      },
+      "createdAt": 1797307122975
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-spk-02_1797308332250": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo694t5_tkel",
+            "appId": "app_kintex_store",
+            "productId": "ktx-lmp-03",
+            "title": "Cantilever Bronze Desk Lamp",
+            "variant": "Spun Bronze / Matte Steel",
+            "price": 295,
+            "quantity": 2,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+          },
+          {
+            "id": "ci_mxo697oa_nk5o",
+            "appId": "app_kintex_store",
+            "productId": "ktx-kbd-01",
+            "title": "Monolith 75 Mechanical Keyboard",
+            "variant": "Anodized Slate / Brass",
+            "price": 340,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+          },
+          {
+            "id": "ci_mxo6z4rk_3lon",
+            "appId": "app_kintex_store",
+            "productId": "ktx-spk-02",
+            "title": "REF-1 Studio Reference Monitor",
+            "variant": "Brushed Brass / Matte Black",
+            "price": 580,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+          }
+        ],
+        "subtotal": 1215
+      },
+      "createdAt": 1797308332264
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-lmp-03_1797308335321": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo694t5_tkel",
+            "appId": "app_kintex_store",
+            "productId": "ktx-lmp-03",
+            "title": "Cantilever Bronze Desk Lamp",
+            "variant": "Spun Bronze / Matte Steel",
+            "price": 295,
+            "quantity": 2,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+          },
+          {
+            "id": "ci_mxo697oa_nk5o",
+            "appId": "app_kintex_store",
+            "productId": "ktx-kbd-01",
+            "title": "Monolith 75 Mechanical Keyboard",
+            "variant": "Anodized Slate / Brass",
+            "price": 340,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+          },
+          {
+            "id": "ci_mxo6z4rk_3lon",
+            "appId": "app_kintex_store",
+            "productId": "ktx-spk-02",
+            "title": "REF-1 Studio Reference Monitor",
+            "variant": "Brushed Brass / Matte Black",
+            "price": 580,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+          }
+        ],
+        "subtotal": 1510
+      },
+      "createdAt": 1797308335335
+    },
+    "app_kintex_store:checkout:checkout_app_kintex_store_1797308343045": {
+      "status": 201,
+      "body": {
+        "ok": true,
+        "order": {
+          "orderId": "ord_mxo6zd3d",
+          "orderNumber": "KT-960547",
+          "appId": "app_kintex_store",
+          "customerName": "H Pooja",
+          "customerEmail": "poojahossurr@gmail.com",
+          "shippingAddress": "h/no 131,Shree Basaweshwara nilaya,Sanjay Gandhi Nagar,Ballari",
+          "items": [
+            {
+              "id": "ci_mxo694t5_tkel",
+              "appId": "app_kintex_store",
+              "productId": "ktx-lmp-03",
+              "title": "Cantilever Bronze Desk Lamp",
+              "variant": "Spun Bronze / Matte Steel",
+              "price": 295,
+              "quantity": 2,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-lmp-03"
+            },
+            {
+              "id": "ci_mxo697oa_nk5o",
+              "appId": "app_kintex_store",
+              "productId": "ktx-kbd-01",
+              "title": "Monolith 75 Mechanical Keyboard",
+              "variant": "Anodized Slate / Brass",
+              "price": 340,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+            },
+            {
+              "id": "ci_mxo6z4rk_3lon",
+              "appId": "app_kintex_store",
+              "productId": "ktx-spk-02",
+              "title": "REF-1 Studio Reference Monitor",
+              "variant": "Brushed Brass / Matte Black",
+              "price": 580,
+              "quantity": 1,
+              "imageUrl": "/api/stores/app_kintex_store/media/ktx-spk-02"
+            }
+          ],
+          "subtotal": 1510,
+          "shipping": 0,
+          "total": 1510,
+          "createdAt": "2026-12-15T04:19:03.049Z"
+        }
+      },
+      "createdAt": 1797308343064
+    },
+    "app_kintex_store:cart:cart_app_kintex_store_ktx-kbd-01_1797308723656": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "ci_mxo77jal_y7rt",
+            "appId": "app_kintex_store",
+            "productId": "ktx-kbd-01",
+            "title": "Monolith 75 Mechanical Keyboard",
+            "variant": "Anodized Slate / Brass",
+            "price": 340,
+            "quantity": 1,
+            "imageUrl": "/api/stores/app_kintex_store/media/ktx-kbd-01"
+          }
+        ],
+        "subtotal": 340
+      },
+      "createdAt": 1797308724342
+    }
+  }
+}
